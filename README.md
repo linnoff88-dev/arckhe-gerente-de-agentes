@@ -1,23 +1,12 @@
-# Gerente que nêÂ£o domina agentes êÂ© o novo gerente que nêÂ£o sabe lidar com pessoas
+[![arckhe-gerente-de-agentes — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-gerente-de-agentes/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+# Gerente que não domina agentes é o novo gerente que não sabe lidar com pessoas
 
+Vídeo explicativo com avatar e voz do Nei Maldaner (ARCKHÉ AI), produzido com o [Explicavideos v2](https://linnoff88-dev.github.io/arckhe-gerente-de-agentes/guia/).
 
-VêÂ­deo explicativo com avatar e voz do Nei Maldaner (ARCKHê AI), produzido com o [Explicavideos v2](https://linnoff88-dev.github.io/
-
-**Assistir:** https://linnoff88-dev.github.io/
+**Assistir:** https://linnoff88-dev.github.io/arckhe-gerente-de-agentes/videos/
 
 - `roteiro/pt.json`: fala e cenas
 - Publicador: `scripts/publica.py` do repo [gestor-de-agentes](https://github.com/linnoff88-dev/gestor-de-agentes)
 
-ConteêÂºdo aberto e gratuito. Para comeêÂ§ar: [OSWork](https://linnoff88-dev.github.io/ êÂ· [GestêÂ£o de Agentes ê¢â¬â os 7 princêÂ­pios](https://linnoff88-dev.github.io/ êÂ· [GestêÂ£o de IA e Agentes](https://eventos.ARCKHê.pro/gestao-ia/).
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+Conteúdo aberto e gratuito. Para começar: [OSWork](https://linnoff88-dev.github.io/arckhe-gerente-de-agentes/oswork/) · [Gestão de Agentes — os 7 princípios](https://linnoff88-dev.github.io/arckhe-gerente-de-agentes/curso-7pa/) · [Gestão de IA e Agentes](https://linnoff88-dev.github.io/arckhe-gerente-de-agentes/gestao-ia/).
